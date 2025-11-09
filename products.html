@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Arova — Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html"><img src="assets/img/logo.jpg" alt="Arova" class="logo-img"></a>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+        <nav id="siteNav" class="nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Collection</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart (<span id="cartCount">0</span>)</a></li>
+            <li id="loginLink"><a href="login.html">Login</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1 class="section-title">Our Collection</h1>
+      <p class="lead">Explore our handcrafted scents. Each bottle is designed to be treasured.</p>
+
+      <div class="product-grid" role="list">
+        <article class="product-card">
+          <div class="product-img-wrap"><img src="assets/img/velvet-oud.jpg" alt="Velvet Oud" class="product-img"></div>
+          <h3>Velvet Oud</h3>
+          <p class="description">An opulent blend of precious oud and velvet-like florals</p>
+          <p class="price">₹1,299</p>
+          <button class="add-to-cart" onclick="addToCart('velvet-oud', 'Velvet Oud', 1299, 'assets/img/velvet-oud.jpg')">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap"><img src="assets/img/amber-silk.jpg" alt="Amber Silk" class="product-img"></div>
+          <h3>Amber Silk</h3>
+          <p class="description">Warm amber wrapped in silken floral notes</p>
+          <p class="price">₹1,499</p>
+          <button class="add-to-cart" onclick="addToCart('amber-silk', 'Amber Silk', 1499, 'assets/img/amber-silk.jpg')">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap"><img src="assets/img/silk-musk.jpg" alt="Silk Musk" class="product-img"></div>
+          <h3>Silk Musk</h3>
+          <p class="description">A refined composition of precious musk and delicate florals</p>
+          <p class="price">₹1,199</p>
+          <button class="add-to-cart" onclick="addToCart('silk-musk', 'Silk Musk', 1199, 'assets/img/silk-musk.jpg')">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-img-wrap"><img src="assets/img/wild-peony.jpg" alt="Wild Peony" class="product-img"></div>
+          <h3>Wild Peony</h3>
+          <p class="description">Fresh peony blossoms with a wild, untamed heart</p>
+          <p class="price">₹1,399</p>
+          <button class="add-to-cart" onclick="addToCart('wild-peony', 'Wild Peony', 1399, 'assets/img/wild-peony.jpg')">Add to Cart</button>
+        </article>
+      </div>
+
+      <div class="collection-footer container reveal">
+        <p class="elegant-text">Your Signature Scent Awaits</p>
+        <p class="description">Each Arova fragrance is crafted with pure essential oils and natural ingredients, designed to evolve beautifully throughout the day.</p>
+      </div>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col">
+          <img src="assets/img/logo.jpg" alt="Arova" class="footer-logo">
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><a href="mailto:hello@arova.example">hello@arova.example</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Arova.</p>
+      </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Arova Perfumes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="logo" href="index.html">
+                <img src="assets/img/logo.jpg" alt="Arova logo" class="logo-img">
+            </a>
+            <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav id="siteNav" class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Collection</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html">Cart (<span id="cartCount">0</span>)</a></li>
+                    <li id="loginLink"><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="cart-page">
+            <h1 class="section-title">Your Shopping Cart</h1>
+            
+            <div id="cartEmpty" class="text-center" style="display: none;">
+                <p>Your cart is empty</p>
+                <a href="products.html" class="btn mt-2">Browse Collection</a>
+            </div>
+
+            <div id="cartContent">
+                <div class="cart-items" id="cartItems">
+                    <!-- Cart items will be inserted here by JavaScript -->
+                </div>
+
+                <div class="cart-summary mt-2">
+                    <div class="cart-total">
+                        <h3>Total: <span id="cartTotal">₹0</span></h3>
+                    </div>
+                    <div class="text-center mt-2">
+                        <a href="checkout.html" class="btn">Proceed to Checkout</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <img src="assets/img/logo.jpg" alt="Arova" class="footer-logo">
+                <p>Handcrafted perfume creations</p>
+            </div>
+            <div class="footer-col">
+                <h4>Collections</h4>
+                <ul>
+                    <li><a href="products.html#new">New Arrivals</a></li>
+                    <li><a href="products.html#bestsellers">Bestsellers</a></li>
+                    <li><a href="products.html#gifts">Gift Sets</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p><a href="mailto:hello@arova.example">hello@arova.example</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Arova. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
